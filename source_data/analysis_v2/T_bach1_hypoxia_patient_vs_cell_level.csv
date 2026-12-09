@@ -1,0 +1,11 @@
+method,level,n,rho,p,n_positive,note
+UCell,patient,16,0.6529411764705881,0.006102046679076996,,
+UCell,cell (pooled),13694,0.44569050167408725,0.0,,
+UCell,cell (patient-centred),13694,0.3725729472954644,0.0,,
+UCell,"cell (within-patient, median of 14)",14,0.39986576822361986,0.0001220703125,14.0,
+UCell,"cell (LMM, random intercept+slope per patient)",13694,0.39773020495736117,7.960964529859986e-26,,standardized beta
+mean-z,patient,16,0.8676470588235294,1.334868129916697e-05,,
+mean-z,cell (pooled),13694,0.5928351895292145,0.0,,
+mean-z,cell (patient-centred),13694,0.5273780482785263,0.0,,
+mean-z,"cell (within-patient, median of 14)",14,0.5283180783090873,0.0001220703125,14.0,
+mean-z,"cell (LMM, random intercept+slope per patient)",13694,0.5618691803481669,9.459420698894023e-49,,standardized beta

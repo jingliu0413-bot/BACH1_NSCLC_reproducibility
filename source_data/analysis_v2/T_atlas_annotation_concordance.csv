@@ -1,0 +1,9 @@
+major_celltype_auto,B,Endothelial,Epithelial,Fibroblast,Mast,Myeloid,Plasma,T/NK
+B,11520,25,54,0,0,22,1151,149
+Endothelial,3,3239,86,61,0,6,5,14
+Epithelial,23,11,24848,33,11,129,96,312
+Fibroblast,3,0,79,6095,0,1,2,18
+Mast,0,5,8,0,4726,1,1,9
+Myeloid,7,6,1454,3,85,47037,48,90
+Plasma,18,2,255,1,3,38,5791,237
+T/NK,35,2,185,5,9,46,82,68109

@@ -1,0 +1,2 @@
+term,odds_ratio,ci_low,ci_high,p,n_cells,model
+malignant_vs_normal_lung_epithelium,1.6297011290446255,1.3782504247643714,1.927026991820728,1.1160580143964832e-08,8562,logistic: detection ~ malignant + log10 UMI + patient fixed effects (GSE131907)

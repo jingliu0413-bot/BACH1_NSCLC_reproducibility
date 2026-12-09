@@ -1,0 +1,7 @@
+embedding,label,median_LISI,mean_LISI,n_categories
+PCA (no integration),dataset,1.0000000000000004,1.0485578189897649,2
+PCA (no integration),sample_id,2.1757575870837575,2.716013244655253,31
+PCA (no integration),major_celltype_auto,1.0,1.040372557432345,8
+Harmony (sample),dataset,1.5943802020343987,1.550593202399437,2
+Harmony (sample),sample_id,5.549996782136239,5.625149826824921,31
+Harmony (sample),major_celltype_auto,1.0,1.0148227747917262,8

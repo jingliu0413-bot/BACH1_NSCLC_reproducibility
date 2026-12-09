@@ -1,10 +1,10 @@
 # BACH1 regulatory-context analysis in NSCLC
 
-This branch (`manuscript-v1-hypoxia-states`, release tag `v1.0-hypoxia-states`) is the code and source-data release for the manuscript
+This branch (`manuscript-v2-hypoxia-states`, release tag `v2.0-hypoxia-states`) is the code and source-data release for the current version of the manuscript
 
-> Liu J, Tang H, Golpon H, Dzik R, Janciauskiene S. *Patient-resolved single-cell analysis links a BACH1-associated transcriptional score to hypoxia-related epithelial states in non-small cell lung cancer.* (submitted, October 2026)
+> Liu J, Tang H, Golpon H, Dzik R, Janciauskiene S. *Patient-resolved single-cell analysis links a BACH1-associated transcriptional score to hypoxia-related epithelial states in non-small cell lung cancer.*
 
-The submitted manuscript, figures and supplementary workbook are in `submission/`. Later analyses on `main` (spatial transcriptomics extension, immunotherapy feasibility work) are not part of this manuscript; see "Scope of this release" below.
+It contains the unchanged v1.0 release (`v1.0-hypoxia-states`; `scripts/`, `source_data/manuscript_submission_20260911/`, `submission/`) plus the analyses added in v2.0 in `analysis_v2/` and `source_data/analysis_v2/` (see `analysis_v2/README.md` and `docs/RELEASE_NOTES_v2.0.md`). All versions are archived on Zenodo under the concept DOI [10.5281/zenodo.23566151](https://doi.org/10.5281/zenodo.23566151). Later analyses on `main` (spatial transcriptomics extension, immunotherapy feasibility work) are not part of this manuscript; see "Scope of this release" below.
 
 ## Analysis Scope
 
@@ -17,9 +17,10 @@ The primary single-cell analysis uses a 13,694-cell malignant epithelial set fro
 
 ## Repository Contents
 
+- `analysis_v2/`: analyses added in v2.0 (uniform raw-UMI re-processing, scorer and robustness analyses, pathway ranking, LuCA replication), current figures and supplementary tables.
 - `scripts/`: download, preprocessing, analysis, robustness, plotting and supplementary-table preparation scripts.
 - `environment/`: pinned analysis and pySCENIC environments.
-- `source_data/`: lightweight source tables; `source_data/manuscript_submission_20260911/` contains the manuscript source tables (spatial audit tables in the same folder belong to the later extension).
+- `source_data/`: lightweight source tables; `source_data/analysis_v2/` contains the result tables of the current manuscript version; `source_data/manuscript_submission_20260911/` contains the manuscript source tables (spatial audit tables in the same folder belong to the later extension).
 - `resources/`: instructions and checksums for external resources; large third-party databases are downloaded locally and not committed.
 - `docs/`: workflow and data/resource manifests.
 

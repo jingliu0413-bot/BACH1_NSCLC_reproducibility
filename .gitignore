@@ -58,3 +58,10 @@ scripts/revise_manuscript_for_*.py
 # OS files
 .DS_Store
 Thumbs.db
+
+# analysis_v2 working directories
+analysis_v2/in/
+analysis_v2/res/
+analysis_v2/fig/
+analysis_v2/luca_tmp/
+gs/

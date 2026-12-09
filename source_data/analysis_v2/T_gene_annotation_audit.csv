@@ -1,0 +1,9 @@
+,0
+GSE131907_genes,29634
+GSE274934_genes,36591
+shared,20311
+only_GSE131907,9323
+only_GSE274934,16280
+atlas_genes_after_filter,28301
+BACH1_in_both,True
+BACH1_ensembl_GSE274934,['ENSG00000156273']

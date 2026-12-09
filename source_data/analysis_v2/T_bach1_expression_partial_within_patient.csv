@@ -1,0 +1,5 @@
+x,y,adjustment,n_patients,median_rho,n_positive,wilcoxon_p
+log-normalised BACH1,Hallmark hypoxia (UCell),"within-patient partial Spearman, adjusted for log UMI and log detected genes",14,0.10217542393161688,11,0.0052490234375
+BACH1 detected (0/1),Hallmark hypoxia (UCell),"within-patient partial Spearman, adjusted for log UMI and log detected genes",14,0.0821372649264451,11,0.0067138671875
+log-normalised BACH1,DoRothEA BACH1 targets (UCell),"within-patient partial Spearman, adjusted for log UMI and log detected genes",14,0.09035519373484646,12,0.0030517578125
+BACH1 detected (0/1),DoRothEA BACH1 targets (UCell),"within-patient partial Spearman, adjusted for log UMI and log detected genes",14,0.09190549124250888,11,0.0030517578125

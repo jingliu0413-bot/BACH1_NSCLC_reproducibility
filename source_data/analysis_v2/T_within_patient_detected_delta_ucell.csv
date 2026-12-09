@@ -1,0 +1,4 @@
+score,n_patients,median_delta,n_positive,wilcoxon_p
+UCell DoRothEA BACH1 (de-overlapped),15,0.009158581495285034,13,0.00030517578125
+mean-z DoRothEA BACH1 (de-overlapped),15,0.09623324021812958,15,6.103515625e-05
+UCell Hallmark hypoxia (de-overlapped),15,0.01356266438961029,14,0.0001220703125

@@ -1,0 +1,17 @@
+level,x,y,n,rho,p,n_positive
+patient,mean log-normalised BACH1,Hallmark hypoxia (UCell),16,0.29705882352941176,0.26386301461352274,
+patient,mean log-normalised BACH1,Hallmark hypoxia (mean-z),16,0.18235294117647058,0.4990748572458002,
+patient,mean log-normalised BACH1,DoRothEA BACH1 (UCell),16,0.42352941176470593,0.10210932208599749,
+patient,mean log-normalised BACH1,DoRothEA BACH1 (mean-z),16,0.3588235294117647,0.17230386289263253,
+patient,pseudobulk BACH1 log(CPM+1),Hallmark hypoxia (UCell),16,0.2676470588235294,0.31625441854830927,
+patient,pseudobulk BACH1 log(CPM+1),Hallmark hypoxia (mean-z),16,0.09411764705882353,0.7288144270239807,
+patient,pseudobulk BACH1 log(CPM+1),DoRothEA BACH1 (UCell),16,0.3,0.2589364525624988,
+patient,pseudobulk BACH1 log(CPM+1),DoRothEA BACH1 (mean-z),16,0.2058823529411765,0.4442846410521442,
+patient,BACH1 detection fraction,Hallmark hypoxia (UCell),16,0.42352941176470593,0.10210932208599749,
+patient,BACH1 detection fraction,Hallmark hypoxia (mean-z),16,0.2058823529411765,0.4442846410521442,
+patient,BACH1 detection fraction,DoRothEA BACH1 (UCell),16,0.5588235294117647,0.024436511424505727,
+patient,BACH1 detection fraction,DoRothEA BACH1 (mean-z),16,0.40294117647058825,0.12174576295254301,
+"cell, within-patient (all cells; median of 14)",log-normalised BACH1,Hallmark hypoxia (UCell),14,0.16150531046989358,0.000244140625,13.0
+"cell, within-patient (BACH1-detected cells; median of 10)",log-normalised BACH1,Hallmark hypoxia (UCell),10,-0.24082344129829358,0.001953125,0.0
+"cell, within-patient (all cells; median of 14)",log-normalised BACH1,DoRothEA BACH1 (UCell),14,0.1454885397571969,0.0003662109375,13.0
+"cell, within-patient (BACH1-detected cells; median of 10)",log-normalised BACH1,DoRothEA BACH1 (UCell),10,-0.05889738205390023,0.556640625,4.0
